@@ -1,6 +1,6 @@
 This database implementation helps to interact with the built-in SQLite database easily.
 First, make a table model.
-# TodaTable model
+# TodoTable model
 - has three columns for category, name and completed status
 - noteby all columns are static fields and initialized in static block
 ```java
